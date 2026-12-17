@@ -1,0 +1,2 @@
+﻿index,label,mse,psnr,interpretation
+1,photo2.pgm | Median Filter,24.967,34.1571,Good quality

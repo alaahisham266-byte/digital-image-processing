@@ -1,0 +1,4 @@
+Image Denoising Quality Comparison (MSE & PSNR)
+====================================================
+
+#1 | photo2.pgm | Median Filter | MSE: 24.967 | PSNR: 34.1571 dB | Good quality
